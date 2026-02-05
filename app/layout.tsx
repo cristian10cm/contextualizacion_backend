@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { Toaster } from "sonner";
+import SideBar from "@/components/ui/side-bar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -19,15 +21,23 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} bg-black ${geistMono.variable} antialiased `}
       >
-        {children}
+        <Toaster position="top-center" />
+        <main className="lg:grid lg:grid-cols-[25%_50%_25%]  w-full">
+          <div>
+            <SideBar></SideBar>
+          </div>
+          <div>
+             {children}
+            <div className="h-16 w-full "></div>
+          </div>
+          <p className="">Aca van a ir recomendaciones</p>
+        </main>
       </body>
     </html>
   );
