@@ -1,5 +1,5 @@
 import { cn } from "@/lib/utils";
-import { TuserLink } from "@/types/home/publications";
+import { TuserLink } from "@/models/home/publications";
 import Link from "next/link";
 import React from "react";
 

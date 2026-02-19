@@ -1,5 +1,5 @@
 "use client";
-import { Tpublication } from "@/types/home/publications";
+import { Tpublication } from "@/models/home/publications";
 import React, { useState } from "react";
 import { Card } from "../ui/card";
 import { formatDate } from "@/utils/formate-date";
@@ -42,7 +42,7 @@ const PublicationSimple = ({
         <p>{pb.description}</p>
       </div>
 
-      <div className="w-full max-h-[350px]  flex  justify-center bg-black/5 ">
+      <div className="w-full max-h-[200px]  flex  justify-center bg-black/5 ">
         <img src={pb.img} className="object-contain" />
       </div>
       {mod && (

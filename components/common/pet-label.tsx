@@ -1,4 +1,4 @@
-import { TPetList } from "@/types/home/publications";
+import { TPetList } from "@/models/home/publications";
 import Link from "next/link";
 import React from "react";
 

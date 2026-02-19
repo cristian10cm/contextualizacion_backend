@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import Cookies from "js-cookie";
-import { Tpet } from "@/types/pet";
+import { Tpet } from "@/models/pet";
 import axios from "axios";
 import { api } from "@/const/api";
 const GetPetId = (petId: string) => {

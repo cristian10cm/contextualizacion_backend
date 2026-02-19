@@ -1,6 +1,6 @@
 "use client";
 import { api } from "@/const/api";
-import { Tpublication } from "@/types/home/publications";
+import { Tpublication } from "@/models/home/publications";
 import axios from "axios";
 import { useEffect, useState } from "react";
 import Cookies from "js-cookie";

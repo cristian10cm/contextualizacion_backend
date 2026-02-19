@@ -2,7 +2,7 @@
 
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "../ui/dialog";
 import Like from "../common/like";
-import LikesHook from "@/hooks/Home/likes";
+import LikesHook from "@/controllers/Home/likes";
 
 const LikesModal = ({
   id,

@@ -5,7 +5,7 @@ import GoTo from "../goTo";
 import { toast } from "sonner";
 import axios from "axios";
 import { api } from "@/const/api";
-import { Tuser } from "@/types/userInfo";
+import { Tuser } from "@/models/userInfo";
 const NewUser = () => {
   const [useLogin, setLogin] = useState<Tuser>({
     name: "",

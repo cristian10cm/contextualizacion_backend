@@ -9,7 +9,7 @@ import {
 } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { usePublicationForm } from "@/hooks/Home/usePublicationForm";
+import { usePublicationForm } from "@/controllers/Home/usePublicationForm";
 import SelectPet from "../common/select-pet";
 type Props = {
   authorId: string;

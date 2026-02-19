@@ -1,6 +1,6 @@
 'use client'
 import Login from "@/components/layout/login";
-import Auth from "@/hooks/auth";
+import Auth from "@/controllers/auth";
 
 const page = () => {
   const { loadSesion } = Auth();

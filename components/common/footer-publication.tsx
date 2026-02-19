@@ -1,7 +1,7 @@
 "use client";
 import React from "react";
 import { Heart, MessageCircle } from "lucide-react";
-import LikesCommentsModal from "@/hooks/Home/like_commets_modal";
+import LikesCommentsModal from "@/controllers/Home/like_commets_modal";
 import LikesModal from "../modales/likes-modal";
 import CommentsModal from "../modales/comments-modal";
 const FooterPublication = ({

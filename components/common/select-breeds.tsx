@@ -1,9 +1,9 @@
 "use client";
 
-import { PublicationFormData } from "@/hooks/Home/usePublicationForm";
-import GetBreedsHook from "@/hooks/pets/get-breeds";
-import GetPetHook from "@/hooks/pets/get-pet";
-import { PetFormData } from "@/hooks/pets/usePetForm";
+import { PublicationFormData } from "@/controllers/Home/usePublicationForm";
+import GetBreedsHook from "@/controllers/pets/get-breeds";
+import GetPetHook from "@/controllers/pets/get-pet";
+import { PetFormData } from "@/controllers/pets/usePetForm";
 import { UseFormRegister } from "react-hook-form";
 
 const SelectRaza = ({

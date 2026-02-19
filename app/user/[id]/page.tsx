@@ -3,7 +3,7 @@ import PetList from "@/components/interface/pet-list";
 import ProfileUser from "@/components/interface/profile-user";
 import Publications from "@/components/interface/publication";
 import { Button } from "@/components/ui/button";
-import UserInfoHook from "@/hooks/user/user";
+import UserInfoHook from "@/controllers/user/user";
 
 const page = () => {
   const { id, tab, setTab } = UserInfoHook();

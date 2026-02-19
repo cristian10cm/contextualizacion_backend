@@ -5,6 +5,4 @@ export const options = [
   { text: "Inicio",link:"/" ,icon:Home},
   {text: "Perfil",link:`/user/${id}` ,icon:User},
   {text: "Chat",link:"/" ,icon:MessageCircle},
-  //  {text: "Guardados",link:"/" ,icon:Heart},
-  //  {text: "Notificaciones",link:"/" ,icon:Bell}
 ];

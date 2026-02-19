@@ -1,4 +1,4 @@
-import { Tcomments } from "@/types/home/comments";
+import { Tcomments } from "@/models/home/comments";
 import { formatDateShort } from "@/utils/format-date-short";
 import React from "react";
 import UserName from "./user-name";

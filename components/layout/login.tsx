@@ -1,5 +1,5 @@
 "use client";
-import LoginHook from "@/hooks/login";
+import LoginHook from "@/controllers/login";
 import { Input } from "../ui/input";
 import { Button } from "../ui/button";
 import Link from "next/link";

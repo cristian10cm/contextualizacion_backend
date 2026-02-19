@@ -5,7 +5,7 @@ import {toast} from "sonner";
 import { api } from "@/const/api";
 import Cookies from "js-cookie";
 import GoTo from "./goTo";
-import { Tuser } from "@/types/userInfo";
+import { Tuser } from "@/models/userInfo";
 const LoginHook = () => {
   const [useLogin, setLogin] = useState({
     email: "",

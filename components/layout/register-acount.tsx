@@ -1,5 +1,5 @@
 "use client";
-import NewUser from "@/hooks/user/newUser";
+import NewUser from "@/controllers/user/newUser";
 import { Input } from "../ui/input";
 import { Button } from "../ui/button";
 import Link from "next/link";

@@ -1,5 +1,5 @@
 'use client'
-import { Tpet } from "@/types/pet";
+import { Tpet } from "@/models/pet";
 import { Card } from "../ui/card";
 import { Button } from "../ui/button";
 import Link from "next/link";

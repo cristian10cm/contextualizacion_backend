@@ -4,7 +4,7 @@ import axios from "axios";
 import { useEffect, useRef, useState } from "react";
 import Cookies from "js-cookie";
 import SendComment from "./send-comment";
-import { Tlikes } from "@/types/home/likes";
+import { Tlikes } from "@/models/home/likes";
 const LikesHook = (publicationId: string) => {
   const [likes, setLikes] = useState<Tlikes[]>([]);
   const [loading, setLoading] = useState(false);

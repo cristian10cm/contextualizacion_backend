@@ -3,7 +3,7 @@ import { api } from "@/const/api";
 import axios from "axios";
 import { useEffect, useRef, useState } from "react";
 import Cookies from "js-cookie";
-import { Tcomments } from "@/types/home/comments";
+import { Tcomments } from "@/models/home/comments";
 import SendComment from "./send-comment";
 const CommentsHook = (
   publicationId: string,

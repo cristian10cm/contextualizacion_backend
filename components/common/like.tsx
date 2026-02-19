@@ -1,4 +1,4 @@
-import { Tlikes } from "@/types/home/likes";
+import { Tlikes } from "@/models/home/likes";
 import { Plus } from "lucide-react";
 import { Button } from "../ui/button";
 import UserName from "./user-name";

@@ -2,7 +2,7 @@
 import PetProfile from "@/components/common/pet-profile";
 import PublicationSimple from "@/components/common/publication-simple";
 import { Button } from "@/components/ui/button";
-import PublicationsPets from "@/hooks/Home/get-publications-pet";
+import PublicationsPets from "@/controllers/Home/get-publications-pet";
 import { useParams } from "next/navigation";
 
 const Page = () => {

@@ -1,6 +1,6 @@
 "use client";
 
-import PublicationsHook from "@/hooks/Home/publications";
+import PublicationsHook from "@/controllers/Home/publications";
 import PublicationSimple from "../common/publication-simple";
 import PublicationDialogForm from "../modales/publication-modal";
 

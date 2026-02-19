@@ -1,6 +1,6 @@
 "use client";
 import { api } from "@/const/api";
-import { Tlikes } from "@/types/home/likes";
+import { Tlikes } from "@/models/home/likes";
 import axios from "axios";
 import Cookies from "js-cookie";
 import React, { useState } from "react";

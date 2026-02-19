@@ -1,7 +1,7 @@
 "use client";
 
 import Main from "@/components/layout/home";
-import Auth from "@/hooks/auth";
+import Auth from "@/controllers/auth";
 export default function Home() {
   const { loadSesion } = Auth();
 

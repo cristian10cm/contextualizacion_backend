@@ -1,5 +1,5 @@
 "use client";
-import GetPetId from "@/hooks/pets/get-pet-id";
+import GetPetId from "@/controllers/pets/get-pet-id";
 import Link from "next/link";
 
 const PetProfile = ({ petId }: { petId: string }) => {

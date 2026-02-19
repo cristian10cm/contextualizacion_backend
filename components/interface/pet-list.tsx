@@ -1,4 +1,4 @@
-import GetPetHook from "@/hooks/pets/get-pet";
+import GetPetHook from "@/controllers/pets/get-pet";
 import React from "react";
 import Pet from "../common/pet";
 import PetDialogForm from "../modales/pet-modal";

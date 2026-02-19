@@ -1,7 +1,7 @@
 import React from "react";
 import { Button } from "../ui/button";
 import { Edit, Loader, Plus } from "lucide-react";
-import GetInfoUser from "@/hooks/user/get-info-user";
+import GetInfoUser from "@/controllers/user/get-info-user";
 
 const ProfileUser = ({ userId }: { userId: string }) => {
   const { loading, user, verifyId, setUser } = GetInfoUser(userId);

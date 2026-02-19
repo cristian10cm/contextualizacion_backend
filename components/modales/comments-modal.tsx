@@ -1,7 +1,7 @@
 "use client";
 import React from "react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "../ui/dialog";
-import LikesCommentsHook from "@/hooks/Home/comments";
+import LikesCommentsHook from "@/controllers/Home/comments";
 import Comment from "../common/comment";
 import { Input } from "../ui/input";
 import { Send } from "lucide-react";

@@ -1,7 +1,7 @@
 "use client";
 
 import { api } from "@/const/api";
-import { Tuser } from "@/types/userInfo";
+import { Tuser } from "@/models/userInfo";
 import axios from "axios";
 import Cookies from "js-cookie";
 import { useEffect, useState } from "react";

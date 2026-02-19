@@ -10,7 +10,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import SelectPet from "../common/select-pet";
-import { usePetForm } from "@/hooks/pets/usePetForm";
+import { usePetForm } from "@/controllers/pets/usePetForm";
 import SelectRaza from "../common/select-breeds";
 type Props = {
   authorId: string;

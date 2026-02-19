@@ -3,7 +3,7 @@ import { api } from "@/const/api";
 import axios from "axios";
 import React, { useCallback, useEffect, useState } from "react";
 import Cookies from "js-cookie";
-import { Tpet } from "@/types/pet";
+import { Tpet } from "@/models/pet";
 import { usePathname } from "next/navigation";
 
 const GetPetHook = (ownerId: string, typeId?: string) => {
